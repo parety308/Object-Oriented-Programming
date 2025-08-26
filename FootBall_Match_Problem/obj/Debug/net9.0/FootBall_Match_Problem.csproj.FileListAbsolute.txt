@@ -1,0 +1,14 @@
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\bin\Debug\net9.0\FootBall_Match_Problem.exe
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\bin\Debug\net9.0\FootBall_Match_Problem.deps.json
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\bin\Debug\net9.0\FootBall_Match_Problem.runtimeconfig.json
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\bin\Debug\net9.0\FootBall_Match_Problem.dll
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\bin\Debug\net9.0\FootBall_Match_Problem.pdb
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.AssemblyInfoInputs.cache
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.AssemblyInfo.cs
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.csproj.CoreCompileInputs.cache
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.dll
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\refint\FootBall_Match_Problem.dll
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.pdb
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\FootBall_Match_Problem.genruntimeconfig.cache
+C:\Projects\Object-Oriented-Programming\FootBall_Match_Problem\obj\Debug\net9.0\ref\FootBall_Match_Problem.dll

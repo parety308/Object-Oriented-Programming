@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FootBall_Match_Problem/1.0.0": {
+        "runtime": {
+          "FootBall_Match_Problem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FootBall_Match_Problem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
